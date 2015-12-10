@@ -1,7 +1,7 @@
 Welcome to the NGS_data_analysis_pipeline wiki!
 ## PAR-CLIP
 ### Adapter sequence
-(1) Hafner et al. adapter
+(1) Hafner et al. adapter  
 Sequence: ATCGTATGCCGTCTTCTGCTTG  
 
 ### Reference
